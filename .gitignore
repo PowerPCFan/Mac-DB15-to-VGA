@@ -1,5 +1,7 @@
 .DS_Store
 Notes.md
+# these go in github releases
+*-gerbers.zip
 
 # For PCBs designed using KiCad: https://www.kicad.org/
 # Format documentation: https://kicad.org/help/file-formats/
