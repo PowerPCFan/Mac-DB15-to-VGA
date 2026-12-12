@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "DA15") (type "KiCad") (uri "${KIPRJMOD}/libs/da15/KiCADv6/da15.pretty") (options "") (descr "DA-15"))
+	(lib (name "VGA") (type "KiCad") (uri "${KIPRJMOD}/libs/vga/KiCADv6/vga.pretty") (options "") (descr "VGA"))
+)
