@@ -1,0 +1,5 @@
+"Reference","Qty","Value","Footprint","Datasheet","MPN","Description"
+"D1,D2","2","BAT85","Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal","","","Schottky diode"
+"J1","1","L717SDA15PA4CH4F","DA15:CONN_L717SDA15PA4CH4F_AMP","L717SDA15PA4CH4F","",""
+"J2","1","L77HDE15SD1CH4F","VGA:AMPHENOL_L77HDE15SD1CH4F","https://s3.amazonaws.com/snapeda/datasheet/L77HDE15SD1CH4F_Amphenol_FCI.pdf","L77HDE15SD1CH4F","Dsub, Stamped Signal 3A, High Density, Right Angle PCB Thru Hole, FP=8.89mm (0.35&mu;in), 15 Socket, Flash Gold, 4-40 Front Screwlock, Ground Tab, With Boardlock"
+"SW1","1","206-10","Button_Switch_THT:SW_DIP_SPSTx10_Slide_9.78x27.58mm_W7.62mm_P2.54mm","","","10x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
