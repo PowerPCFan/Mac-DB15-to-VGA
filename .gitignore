@@ -42,6 +42,8 @@ fp-info-cache
 **/*-backups/*.zip
 
 # Local git-based history (KiCad 9.0+)
+# so i don't forget in the future: the .history dir has its OWN git repo used for history features
+# it looks like it's being tracked in YOUR repo when looking in VSCode file explorer, but it's NOT
 .history
 
 # Local project settings
